@@ -32,7 +32,7 @@ img{display:block;max-width:100%}
 </style>
 <div class="strip">ДОСТАВКА ПО ЧЕЧНЕ · ПРИМЕРКА ПРИ ПОЛУЧЕНИИ</div>
 <header class="top"><div class="wrap"><a class="logo" href="#">STYLON.</a>
-<nav class="nav"><a href="#cat" data-jump="shoes">Кроссовки</a><a href="#cat" data-jump="hood">Худи</a><a href="#cat" data-jump="suit">Костюмы</a><a href="#cat" data-jump="tee">Футболки</a></nav>
+<nav class="nav"><a href="#cat" data-jump="shoes">Кроссовки</a><a href="#cat" data-jump="hood">Худи</a><a href="#cat" data-jump="pants">Штаны</a><a href="#cat" data-jump="suit">Костюмы</a><a href="#cat" data-jump="tee">Футболки</a></nav>
 <button class="bag" id="bagBtn" aria-label="Корзина"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bagN">0</b></button></div></header>
 
 <style>
@@ -168,8 +168,15 @@ const P=[
 {id:'dior-k',c:'hood',n:'Зип-худи Dior, чёрный',p:6900,img:'dior-black.jpg',tag:'',d:'Плотный трикотаж, капюшон и планка с монограммой.',sz:SZ_CL},
 {id:'on-h',c:'hood',n:'Зип-худи On',p:5900,img:'on-hoodie.jpg',tag:'',d:'Минималистичный, мягкий начёс внутри, двусторонняя молния.',sz:SZ_CL},
 {id:'lv',c:'suit',n:'Костюм Louis Vuitton',p:12900,img:'lv-kostum.jpg',tag:'ХИТ',d:'Зип-худи и брюки прямого кроя. Металлический логотип.',sz:SZ_CL},
-{id:'on-t',c:'tee',n:'Футболка On',p:2900,img:'on-tee.jpg',tag:'',d:'Лёгкая, дышащая, не теряет форму после стирки.',sz:SZ_CL}];
-const CH=[['all','Все'],['shoes','Кроссовки'],['hood','Худи'],['suit','Костюмы'],['tee','Футболки']];
+{id:'on-t',c:'tee',n:'Футболка On',p:2900,img:'on-tee.jpg',tag:'',d:'Лёгкая, дышащая, не теряет форму после стирки.',sz:SZ_CL},
+{id:'on-s',c:'shoes',n:'On Cloudsurfer Max',p:10900,img:'on-surfer.jpg',tag:'НОВИНКА',d:'Мягкая подошва с волнами CloudTec, вязаный верх. Цвет — песочный.',sz:SZ_SH},
+{id:'hermes',c:'shoes',n:'Hermès Bouncing',p:9900,img:'hermes.jpg',tag:'',d:'Замша, рифлёная белая подошва, фирменная «H» на пятке.',sz:SZ_SH},
+{id:'j1g',c:'shoes',n:'Jordan 1 Low × Gucci',p:8900,img:'j1-gucci.jpg',tag:'ХИТ',d:'Тёмно-синяя замша, перевёрнутый свуш, вышивка Gucci.',sz:SZ_SH},
+{id:'j1d',c:'shoes',n:'Jordan 1 Low × Dior',p:8900,img:'j1-dior.jpg',tag:'',d:'Тёмно-синий и молочный, логотипы Dior на пятке и язычке.',sz:SZ_SH},
+{id:'arc',c:'pants',n:'Карго Arc\'teryx',p:4900,img:'arc-cargo.jpg',tag:'НОВИНКА',d:'Чёрные, на резинке со шнурком, накладные карманы.',sz:SZ_CL},
+{id:'jeans',c:'pants',n:'Джинсы Dior',p:5900,img:'dior-jeans.jpg',tag:'',d:'Прямой крой, винтажная стирка, плотный деним.',sz:['28','29','30','31','32','33','34','36']},
+{id:'dior-s',c:'suit',n:'Костюм Dior «Les Fleurs du Mal»',p:9900,img:'dior-kostum.jpg',tag:'ХИТ',d:'Худи с вышивкой на спине и брюки-карго с нашивкой.',sz:SZ_CL}];
+const CH=[['all','Все'],['shoes','Кроссовки'],['hood','Худи'],['pants','Штаны'],['suit','Костюмы'],['tee','Футболки']];
 const $=i=>document.getElementById(i),rub=n=>n.toLocaleString('ru-RU')+' ₽',by=id=>P.find(x=>x.id===id);
 let cat='all',cart=[],cur=null,size=null;
 function chips(){$('chips').innerHTML=CH.map(([k,v])=>`<button data-c="${k}" aria-pressed="${k===cat}">${v}</button>`).join('')}
