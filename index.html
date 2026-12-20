@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STYLON — одежда и кроссовки</title>
+<meta name="description" content="Кроссовки, худи, костюмы. Выберите размер и оформите заказ в WhatsApp.">
+<meta property="og:title" content="STYLON — одежда и кроссовки">
+<meta property="og:description" content="Выберите размер — заказ сразу в WhatsApp.">
+<meta property="og:image" content="/img/og.jpg">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ebeae6;--paper:#f6f5f2;--ink:#0c0c0c;--mut:#6f6d68;--line:#d6d4ce}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Manrope,sans-serif;font-weight:700;line-height:.95;margin:0;text-transform:uppercase}
+button,a.btn{font:700 14px Manrope,sans-serif;min-height:46px;padding:0 20px;border-radius:0;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;letter-spacing:.02em}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #000;outline-offset:2px}
+.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.wrap{max-width:1180px;margin:auto;padding:0 16px}
+img{display:block;max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.strip{background:var(--ink);color:#fff;font:600 12px Manrope;text-align:center;padding:8px;letter-spacing:.06em}
+.top{position:sticky;top:0;z-index:20;background:rgba(235,234,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:700 26px Oswald;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.nav{display:none;gap:26px;font-weight:600;font-size:14px}.nav a{color:var(--ink);text-decoration:none}
+@media(min-width:820px){.nav{display:flex}}
+.bag{position:relative;border:0;min-height:44px;padding:0 6px}
+.bag b{position:absolute;top:4px;right:-4px;background:var(--ink);color:#fff;font-size:11px;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center}
+</style>
+<div class="strip">ДОСТАВКА ПО ЧЕЧНЕ · ПРИМЕРКА ПРИ ПОЛУЧЕНИИ</div>
+<header class="top"><div class="wrap"><a class="logo" href="#">STYLON.</a>
+<nav class="nav"><a href="#cat" data-jump="shoes">Кроссовки</a><a href="#cat" data-jump="hood">Худи</a><a href="#cat" data-jump="suit">Костюмы</a><a href="#cat" data-jump="tee">Футболки</a></nav>
+<button class="bag" id="bagBtn" aria-label="Корзина"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bagN">0</b></button></div></header>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:26px 0 0}
+.hero .kick{font:700 13px Manrope;letter-spacing:.14em;color:var(--mut)}
+.giant{font:700 clamp(96px,27vw,300px)/.8 Oswald;letter-spacing:-.02em;margin:10px 0 0 -6px;color:var(--ink);white-space:nowrap}
+.shoe{position:relative;z-index:2;width:min(112%,1100px);margin:-21vw -8% 0 auto;mix-blend-mode:multiply;transform:rotate(-8deg);animation:float 5s ease-in-out infinite alternate}
+@media(min-width:900px){.shoe{margin-top:-230px;width:820px}}
+@keyframes float{to{transform:rotate(-6deg) translateY(-10px)}}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:6px 0 30px}
+.hero h1{font-size:clamp(40px,10vw,76px)}
+.hero p{color:var(--mut);max-width:30ch;margin:10px 0 18px}
+.price-tag{text-align:right;font-size:14px;color:var(--mut)}.price-tag b{display:block;color:var(--ink);font:700 28px Oswald}
+</style>
+<section class="hero"><div class="wrap">
+<div class="kick">НОВАЯ КОЛЛЕКЦИЯ · ЗИМА</div>
+<div class="giant" aria-hidden="true">STYLON</div>
+<img class="shoe" src="/img/hero-shoe.jpg" alt="Кроссовки On Cloud X4">
+<div class="row"><div><h1>Стиль<br>на каждый день</h1><p>Кроссовки, худи и костюмы. Выберите размер — заказ сразу в WhatsApp.</p><a class="btn dark" href="#cat">Смотреть каталог →</a></div>
+<div class="price-tag">On Cloud X4<b>11 900 ₽</b></div></div>
+</div></section>
+
+<style>
+.cats{background:var(--ink);padding:14px 0}
+.cats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cats button{display:block;border:0;padding:0;min-height:0;color:#fff;text-align:left}
+.cats img{aspect-ratio:1;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .3s}
+.cats button:hover img{filter:none}
+.cats span{display:block;font:700 13px Oswald;letter-spacing:.12em;padding:8px 0 2px;text-align:center}
+</style>
+<section class="cats"><div class="wrap">
+<button data-jump="shoes"><img src="/img/af1-sq.jpg" alt=""><span>КРОССОВКИ</span></button>
+<button data-jump="hood"><img src="/img/dior-bordo.jpg" alt=""><span>ХУДИ</span></button>
+<button data-jump="suit"><img src="/img/lv-kostum.jpg" alt=""><span>КОСТЮМЫ</span></button>
+<button data-jump="tee"><img src="/img/on-tee.jpg" alt=""><span>ФУТБОЛКИ</span></button>
+</div></section>
+
+<style>
+.cat{padding:44px 0 20px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:14px}
+.head h2{font-size:clamp(34px,8vw,56px)}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-bottom:18px}
+.chips button{flex:none;min-height:38px;padding:0 14px;font-size:13px;border-color:var(--line)}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:820px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:var(--paper);display:flex;flex-direction:column;cursor:pointer;animation:in .35s ease both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.card .pic{position:relative;background:#fff;aspect-ratio:1;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .pic img{transform:scale(1.04)}
+.card .tag{position:absolute;left:8px;top:8px;background:var(--ink);color:#fff;font:700 11px Manrope;letter-spacing:.08em;padding:4px 8px}
+.card .info{padding:10px 12px 12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px;flex:1}
+.card b{display:block;font-size:14px;font-weight:700;line-height:1.25}.card span{font:700 18px Oswald}
+.card .plus{flex:none;width:38px;height:38px;min-height:38px;padding:0;background:var(--ink);color:#fff}
+.note{color:var(--mut);font-size:13px;margin-top:14px}
+</style>
+<section class="cat" id="cat"><div class="wrap">
+<div class="head"><h2>Каталог</h2><span class="note" id="cnt"></span></div>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+<p class="note">Пример наполнения: цены условные — в настоящем каталоге будут ваши товары и цены, их можно менять с телефона.</p>
+</div></section>
+
+<style>
+.banner{position:relative;background:var(--ink);color:#fff;overflow:hidden;min-height:420px;display:flex;align-items:flex-end}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;opacity:.85}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,12,.85),rgba(12,12,12,.2) 70%)}
+.banner .wrap{position:relative;z-index:1;padding:40px 16px;width:100%}
+.banner .k{font:700 12px Manrope;letter-spacing:.14em;color:#bbb}
+.banner h2{font-size:clamp(46px,12vw,96px);margin:8px 0 10px}
+.banner p{color:#cfcfcf;max-width:26ch;margin:0 0 18px}
+.banner .btn{border-color:#fff;color:#fff}
+</style>
+<section class="banner"><img src="/img/af1.jpg" alt="Кроссовки Nike Air Force 1"><div class="wrap">
+<div class="k">КЛАССИКА</div><h2>Белые<br>всегда в моде</h2><p>Nike Air Force 1 — пара, которая подходит ко всему.</p><button class="btn" data-open="af1">Выбрать размер →</button></div></section>
+
+<style>
+.why{padding:40px 0}
+.why .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.why div{background:var(--bg);padding:20px}
+.why b{display:block;font:700 20px Oswald;text-transform:uppercase;margin-bottom:4px}.why span{color:var(--mut);font-size:15px}
+footer{background:var(--ink);color:#bbb;padding:36px 0 40px;font-size:14px}
+footer .logo{color:#fff;display:block;margin-bottom:8px}
+footer a{color:#fff}
+</style>
+<section class="why"><div class="wrap">
+<div><b>Проверяем каждую вещь</b><span>Перед отправкой смотрим швы, молнии и подошву.</span></div>
+<div><b>Примерка при получении</b><span>Не подошёл размер — поменяем.</span></div>
+<div><b>Заказ в WhatsApp</b><span>Выбрали размер — отправили, мы перезвоним.</span></div>
+</div></section>
+<footer><div class="wrap"><span class="logo">STYLON.</span>Одежда и кроссовки · Чечня<br>Заказы: +7 938 001-26-25<br><br>Made by <a href="https://t.me/antracit_develoopment" target="_blank" rel="noopener">ANTRACIT</a></div></footer>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:50;display:none}
+.sheet.open{display:block}
+.sheet .bg{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.sheet .box{position:absolute;left:0;right:0;bottom:0;max-height:92svh;overflow:auto;background:var(--paper);padding:18px 16px 22px;animation:up .3s cubic-bezier(.22,.7,.2,1)}
+@media(min-width:700px){.sheet .box{left:auto;top:0;width:440px;max-height:none}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.x{position:absolute;right:10px;top:10px;width:42px;min-height:42px;padding:0;border:0;font-size:22px}
+.pv img{background:#fff;aspect-ratio:1;object-fit:cover;width:100%}
+.pv h3{font-size:30px;margin:14px 0 4px}.pv .pr{font:700 26px Oswald}
+.pv .d{color:var(--mut);font-size:15px;margin:8px 0 14px}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 16px}
+.sizes button{min-height:42px;min-width:52px;padding:0 10px;border-color:var(--line);font-size:14px}
+.sizes button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lbl{font:700 12px Manrope;letter-spacing:.1em;color:var(--mut)}
+.full{width:100%}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:64px;object-fit:cover;background:#fff}
+.line small{color:var(--mut)}.line button{min-height:34px;width:34px;padding:0;border:0;font-size:18px}
+.f{display:grid;gap:6px;margin-top:12px}.f input{font:16px Manrope;min-height:46px;border:1.5px solid var(--line);padding:0 12px;background:#fff}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 12px}.tot b{font:700 30px Oswald}
+.empty{color:var(--mut);padding:30px 0}
+</style>
+<div class="sheet" id="pv"><div class="bg" data-close></div><div class="box"><button class="x" data-close aria-label="Закрыть">×</button><div class="pv" id="pvIn"></div></div></div>
+<div class="sheet" id="cart"><div class="bg" data-close></div><div class="box"><button class="x" data-close aria-label="Закрыть">×</button>
+<h3 style="font-size:30px">Корзина</h3><div id="cList"></div>
+<div id="cForm"><label class="f"><span class="lbl">ИМЯ</span><input id="nm" placeholder="Как к вам обращаться"></label>
+<label class="f"><span class="lbl">АДРЕС ИЛИ САМОВЫВОЗ</span><input id="ad" placeholder="Село, улица — или «заберу сам»"></label>
+<div class="tot"><span>Итого</span><b id="tot">0 ₽</b></div><button class="dark full" id="send">Оформить заказ в WhatsApp</button></div></div></div>
+
+<script>
+{
+const WA='79380012625';
+const SZ_SH=['39','40','41','42','43','44','45'],SZ_CL=['S','M','L','XL','XXL'];
+const P=[
+{id:'af1',c:'shoes',n:'Nike Air Force 1 \'07',p:8900,img:'af1-sq.jpg',tag:'ХИТ',d:'Белая кожа, классическая подошва. Подходит к джинсам, карго и спортивным костюмам.',sz:SZ_SH},
+{id:'nb',c:'shoes',n:'New Balance 530',p:7900,img:'nb530.jpg',tag:'НОВИНКА',d:'Лёгкие, с сеткой и серебристыми вставками. Мягкая амортизация на весь день.',sz:SZ_SH},
+{id:'on',c:'shoes',n:'On Cloud X4',p:11900,img:'on-cloud.jpg',tag:'',d:'Беговые и на каждый день. Подошва CloudTec — шаг как по облакам.',sz:SZ_SH},
+{id:'dior-b',c:'hood',n:'Зип-худи Dior, бордовый',p:6900,img:'dior-bordo.jpg',tag:'НОВИНКА',d:'Плотный трикотаж, капюшон и планка с монограммой.',sz:SZ_CL},
+{id:'dior-k',c:'hood',n:'Зип-худи Dior, чёрный',p:6900,img:'dior-black.jpg',tag:'',d:'Плотный трикотаж, капюшон и планка с монограммой.',sz:SZ_CL},
+{id:'on-h',c:'hood',n:'Зип-худи On',p:5900,img:'on-hoodie.jpg',tag:'',d:'Минималистичный, мягкий начёс внутри, двусторонняя молния.',sz:SZ_CL},
+{id:'lv',c:'suit',n:'Костюм Louis Vuitton',p:12900,img:'lv-kostum.jpg',tag:'ХИТ',d:'Зип-худи и брюки прямого кроя. Металлический логотип.',sz:SZ_CL},
+{id:'on-t',c:'tee',n:'Футболка On',p:2900,img:'on-tee.jpg',tag:'',d:'Лёгкая, дышащая, не теряет форму после стирки.',sz:SZ_CL}];
+const CH=[['all','Все'],['shoes','Кроссовки'],['hood','Худи'],['suit','Костюмы'],['tee','Футболки']];
+const $=i=>document.getElementById(i),rub=n=>n.toLocaleString('ru-RU')+' ₽',by=id=>P.find(x=>x.id===id);
+let cat='all',cart=[],cur=null,size=null;
+function chips(){$('chips').innerHTML=CH.map(([k,v])=>`<button data-c="${k}" aria-pressed="${k===cat}">${v}</button>`).join('')}
+function grid(){const L=P.filter(x=>cat==='all'||x.c===cat);$('cnt').textContent=L.length+' '+(L.length===1?'товар':L.length<5?'товара':'товаров');
+ $('grid').innerHTML=L.map((x,i)=>`<article class="card" data-open="${x.id}" style="animation-delay:${i*40}ms"><div class="pic"><img src="/img/${x.img}" alt="${x.n}" loading="lazy">${x.tag?`<span class="tag">${x.tag}</span>`:''}</div><div class="info"><div><b>${x.n}</b><span>${rub(x.p)}</span></div><button class="plus" data-open="${x.id}" aria-label="Выбрать размер">+</button></div></article>`).join('')}
+function open(id){cur=by(id);size=null;$('pvIn').innerHTML=`<img src="/img/${cur.img}" alt=""><h3>${cur.n}</h3><div class="pr">${rub(cur.p)}</div><p class="d">${cur.d}</p><div class="lbl">РАЗМЕР</div><div class="sizes" id="sz">${cur.sz.map(s=>`<button data-s="${s}" aria-pressed="false">${s}</button>`).join('')}</div><button class="dark full" id="addB">Выберите размер</button>`;$('pv').classList.add('open')}
+function bag(){$('bagN').textContent=cart.length;
+ $('cList').innerHTML=cart.length?cart.map((x,i)=>{const p=by(x.id);return `<div class="line"><img src="/img/${p.img}" alt=""><div><b>${p.n}</b><br><small>Размер ${x.s} · ${rub(p.p)}</small></div><button data-rm="${i}" aria-label="Убрать">×</button></div>`}).join(''):'<p class="empty">Пока пусто. Выберите вещь и размер.</p>';
+ $('cForm').hidden=!cart.length;$('tot').textContent=rub(cart.reduce((s,x)=>s+by(x.id).p,0))}
+document.addEventListener('click',e=>{const t=e.target;
+ const o=t.closest('[data-open]');if(o){open(o.dataset.open);return}
+ const j=t.closest('[data-jump]');if(j){cat=j.dataset.jump;chips();grid();$('cat').scrollIntoView({behavior:'smooth'});return}
+ const c=t.closest('[data-c]');if(c){cat=c.dataset.c;chips();grid();return}
+ if(t.closest('[data-close]')){document.querySelectorAll('.sheet').forEach(s=>s.classList.remove('open'));return}
+ const s=t.closest('[data-s]');if(s){size=s.dataset.s;document.querySelectorAll('#sz button').forEach(b=>b.setAttribute('aria-pressed',b===s));$('addB').textContent='В корзину · '+rub(cur.p);return}
+ if(t.id==='addB'){if(!size){$('addB').textContent='Сначала выберите размер';return}cart.push({id:cur.id,s:size});bag();$('pv').classList.remove('open');$('cart').classList.add('open');return}
+ const r=t.closest('[data-rm]');if(r){cart.splice(+r.dataset.rm,1);bag();return}
+ if(t.closest('#bagBtn')){bag();$('cart').classList.add('open');return}
+ if(t.id==='send'){const msg=['Здравствуйте! Хочу заказать:','',...cart.map((x,i)=>`${i+1}. ${by(x.id).n}, размер ${x.s} — ${rub(by(x.id).p)}`),'','Итого: '+$('tot').textContent,$('nm').value.trim()?'Имя: '+$('nm').value.trim():null,$('ad').value.trim()?'Адрес: '+$('ad').value.trim():null].filter(x=>x!==null).join('\n');window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank')}
+});
+chips();grid();bag();
+}
+</script></body></html>
